@@ -345,6 +345,11 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
   *,*::before,*::after{animation:none!important;transition:none!important}
   .rv{opacity:1;transform:none}
 }
+.ev-empty{margin-top:18px;color:var(--muted)}
+.music-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+.spot{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);min-height:352px}
+.spot iframe{display:block;border:0}
+@media (max-width:860px){.music-grid{grid-template-columns:1fr;gap:24px}}
 </style>
 </head>
 <body>
@@ -538,7 +543,32 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
     <p class="lead rv d2">Soirées, stages, festivals et concerts : réservez directement en ligne sur HelloAsso.</p>
 
     <div class="events">
-      <article class="ev feat rv">
+      <article class="ev feat rv" data-end="2026-11-22T21:00">
+        <div class="poster" data-lb="img/domingo-blanco.jpg"><img src="img/domingo-blanco.jpg" alt="Affiche Fresto, El Sonero del Amor, Domingo de Blanco, dimanche 22 novembre 2026" loading="lazy" style="object-position:top"></div>
+        <div class="info">
+          <span class="date">◆ Dimanche 22 novembre 2026 · Première fois en France</span>
+          <h3>Fresto — <span class="grad-text">Domingo de Blanco</span></h3>
+          <p>El Sonero del Amor en concert à Bordeaux, précédé d'un cours de Lady Style son cubain avec Yané, puis fiesta avec DJ Chanchan. Dress code : tout en blanc !</p>
+          <ul class="ev-facts">
+            <li><b>14h</b> Lady Style son cubain avec Yané</li>
+            <li><b>15h</b> ouverture des portes + cocktail de bienvenue</li>
+            <li><b>16h</b> concert de Fresto</li>
+            <li><b>17h30 → 21h</b> fiesta avec DJ Chanchan</li>
+            <li><b>35 €</b> prévente · dress code blanc</li>
+            <li><b>Le Chaudron</b> 15 av. Roland Dorgelès, Mérignac</li>
+          </ul>
+          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-fresto-el-sonero-del-amor">Réserver ma place</a><button class="btn btn-ghost btn-sm" data-lb="img/domingo-blanco.jpg">Voir l'affiche</button></div>
+        </div>
+      </article>
+      <article class="ev wide rv" data-end="2026-11-27T02:00">
+        <div class="info">
+          <span class="date">◆ Jeudi 26 novembre 2026</span>
+          <h3>Fresto à Montpellier — <span class="grad-text">El sonero del amor</span></h3>
+          <p>Dernière date de la tournée française de Fresto, à Pérols (34).</p>
+          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-de-fresto-a-montpellier-perols">Réserver</a></div>
+        </div>
+      </article>
+      <article class="ev feat rv" data-end="2027-01-01T02:00">
         <div class="poster" data-lb="img/reveillon.jpg"><img src="img/reveillon.jpg" alt="Affiche Lo Mejor de Mí, le musical, réveillon du 31 décembre 2026" loading="lazy" style="object-position:top"></div>
         <div class="info">
           <span class="date">◆ Réveillon · 31 décembre 2026</span>
@@ -553,39 +583,8 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
           <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/spectacle-musical-lo-mejor-de-mi-le-reveillon">Réserver mon réveillon</a><button class="btn btn-ghost btn-sm" data-lb="img/reveillon.jpg">Voir l'affiche</button></div>
         </div>
       </article>
-      <article class="ev rv">
-        <div class="poster" data-lb="img/alocubano.jpg"><img src="img/alocubano.jpg" alt="Affiche A lo Cubano" loading="lazy"></div>
-        <div class="info">
-          <span class="date">◆ Samedi 31 octobre 2026</span>
-          <h3>Fin de semana A lo Cubano</h3>
-          <p>Avec Yané, Keke et DJ Lolo. Stages de son cubain et rueda de casino, repas cubain et soirée dansante au Château de Thouars, Talence.</p>
-          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/fin-de-semana-a-lo-cubano-le-31-octobre-2026">Réserver</a><button class="btn btn-ghost btn-sm" data-lb="img/alocubano.jpg">Tarifs & programme</button></div>
-        </div>
-      </article>
-      <article class="ev rv d1">
-        <div class="poster" data-lb="img/ev1.jpg,img/ev5.jpg,img/ev4.jpg,img/ev2.jpg"><img src="img/ev1.jpg" alt="Affiche Festival El Son se Viste de Gala" loading="lazy" style="object-position:top"></div>
-        <div class="info">
-          <span class="date">◆ 13 → 15 novembre 2026</span>
-          <h3>Festival El Son se Viste de Gala</h3>
-          <p>Avec Mixael Cabrera à Santa Susanna (Espagne). Workshops, concerts et Yané au line-up.</p>
-          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/festival-el-son-se-viste-de-gala">Réserver</a><button class="btn btn-ghost btn-sm" data-lb="img/ev1.jpg,img/ev5.jpg,img/ev4.jpg,img/ev2.jpg">Programme</button></div>
-        </div>
-      </article>
-      <article class="ev wide rv">
-        <div class="info">
-          <span class="date">◆ Tournée · novembre 2026</span>
-          <h3>Fresto en France — <span class="grad-text">El sonero del amor</span></h3>
-          <p>Cinq dates de concert, choisissez la vôtre :</p>
-          <div class="tour">
-            <a target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-de-fresto-a-pau"><b>19</b><span>novembre</span><em>Pau (64)</em><i>Réserver →</i></a>
-            <a target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-de-fresto-a-alairac-20-min-de-carcassonne"><b>20</b><span>novembre</span><em>Alairac (11)</em><i>Réserver →</i></a>
-            <a target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-de-fresto-a-angouleme"><b>21</b><span>novembre</span><em>Angoulême (16)</em><i>Réserver →</i></a>
-            <a target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-fresto-el-sonero-del-amor"><b>22</b><span>novembre</span><em>Mérignac (33)</em><i>Réserver →</i></a>
-            <a target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-de-fresto-a-montpellier-perols"><b>26</b><span>novembre</span><em>Montpellier (34)</em><i>Réserver →</i></a>
-          </div>
-        </div>
-      </article>
     </div>
+    <p class="ev-empty rv" hidden>Les prochaines dates arrivent très vite : suivez-nous sur nos réseaux.</p>
     <div class="fb-line rv"><span>Tous nos événements sont aussi annoncés sur nos réseaux.</span>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://www.facebook.com/profile.php?id=100057338744430">Facebook</a><a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://www.instagram.com/suena_cubano/">Instagram</a></div></div>
   </div>
@@ -627,6 +626,18 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
       <figure class="vid rv d1"><video src="video/cours.mp4" poster="video/cours.jpg" preload="none" playsinline controls></video><figcaption>En plein cours</figcaption></figure>
       <figure class="vid rv d2"><video src="video/mer.mp4" poster="video/mer.jpg" preload="none" playsinline controls></video><figcaption>En voyage avec les élèves</figcaption></figure>
     </div>
+  </div>
+</section>
+
+<!-- SPOTIFY -->
+<section class="music" id="musique" style="padding-top:20px">
+  <div class="wrap music-grid">
+    <div>
+      <span class="eyebrow rv">Coup de cœur</span>
+      <h2 class="h2 rv d1">Notre coup de cœur <span class="grad-text">musique cubaine</span>.</h2>
+      <p class="lead rv d2">Mixael Cabrera, le sonero qui nous fait vibrer en cours comme sur scène, et l'inspiration de notre musical « Lo Mejor de Mí ». Lancez la playlist et dansez !</p>
+    </div>
+    <div class="spot rv d1"><iframe title="Mixael Cabrera sur Spotify" src="https://open.spotify.com/embed/artist/4MWYblLvv6duBzTH9WZUWJ?utm_source=generator&amp;theme=0" width="100%" height="352" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>
   </div>
 </section>
 
@@ -796,6 +807,9 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
     location.href=`mailto:suenacubano@yahoo.fr?subject=${encodeURIComponent('[Site] '+f.get('sujet'))}&body=${encodeURIComponent(body)}`;
   });
 })();
+</script>
+<script>
+(function(){var now=new Date(),left=0;document.querySelectorAll('.events [data-end]').forEach(function(e){if(new Date(e.dataset.end)<now)e.remove();else left++});if(!left){var m=document.querySelector('.ev-empty');if(m)m.hidden=false}})();
 </script>
 </body>
 </html>
