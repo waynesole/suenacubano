@@ -350,6 +350,17 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
 .spot{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--surface);min-height:352px}
 .spot iframe{display:block;border:0}
 @media (max-width:860px){.music-grid{grid-template-columns:1fr;gap:24px}}
+.une{padding:90px 0 40px}
+.une-grid{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:48px;align-items:center}
+.une-vid{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(247,201,72,.35);background:#000;aspect-ratio:9/16;box-shadow:var(--shadow)}
+.une-vid video{width:100%;height:100%;object-fit:cover;display:block}
+.une-txt{display:flex;flex-direction:column;gap:18px}
+.une .actions{display:flex;gap:10px;flex-wrap:wrap}
+.gift{display:flex;gap:14px;align-items:center;background:linear-gradient(120deg,rgba(247,201,72,.1),transparent 70%),var(--surface);border:1px solid rgba(247,201,72,.3);border-radius:16px;padding:12px}
+.gift img{width:64px;height:80px;object-fit:cover;object-position:top;border-radius:10px;cursor:zoom-in}
+.gift p{font-size:14px;color:var(--muted)}
+.gift b{display:block;color:var(--text);font-size:15px;margin-bottom:2px}
+@media (max-width:860px){.une{padding:60px 0 20px}.une-grid{grid-template-columns:1fr;gap:28px}.une-vid{max-width:360px;width:100%;margin:0 auto}}
 </style>
 </head>
 <body>
@@ -386,11 +397,11 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
       </div>
     </div>
     <aside class="next-card rv d2" aria-label="Prochain événement">
-      <img src="img/alocubano.jpg" alt="Affiche Fin de semana A lo Cubano">
+      <img src="img/lo-mejor.jpg" alt="Affiche Lo Mejor de Mí, le musical" style="object-position:top">
       <div>
-        <span class="tag">Prochain rendez-vous</span>
-        <h3>A lo Cubano</h3>
-        <p>Sam. 31 oct. · Château de Thouars, Talence</p>
+        <span class="tag">Réveillon 100 % cubain</span>
+        <h3>Lo Mejor de Mí</h3>
+        <p>31 déc. · Le Chaudron, Mérignac</p>
       </div>
       <div class="countdown" id="cd">
         <div><b data-u="d">--</b><span>jours</span></div>
@@ -398,7 +409,7 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
         <div><b data-u="m">--</b><span>min</span></div>
         <div><b data-u="s">--</b><span>sec</span></div>
       </div>
-      <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/fin-de-semana-a-lo-cubano-le-31-octobre-2026">Réserver ma place</a>
+      <a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/spectacle-musical-lo-mejor-de-mi-le-reveillon">Réserver mon réveillon</a>
     </aside>
   </div>
 </section>
@@ -409,6 +420,26 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
     <span>Rumba cubaine</span><span>Salsa afro rumba</span><span>Lady Style</span><span>Danses afro-cubaines</span><span>Son cubain</span><span>Atelier chorégraphique</span>
   </div>
 </div>
+
+<!-- A LA UNE -->
+<section class="une" id="une">
+  <div class="wrap une-grid">
+    <figure class="une-vid rv"><video src="video/lo-mejor.mp4" poster="video/lo-mejor.jpg" preload="none" playsinline controls></video></figure>
+    <div class="une-txt">
+      <span class="eyebrow rv">◆ À la une · 31 décembre 2026</span>
+      <h2 class="h2 rv d1">Lo Mejor de Mí, <span class="grad-text">le Musical</span>.</h2>
+      <p class="lead rv d2">Un réveillon 100 % cubain à Mérignac : le spectacle musical « Lo Mejor de Mí » (Le Son de Cuba) avec musiciens en live, un repas cubain et la fiesta avec tous les artistes jusqu'à 2h du matin.</p>
+      <ul class="ev-facts rv d2">
+        <li><b>20h</b> ouverture des portes</li>
+        <li><b>21h</b> spectacle</li>
+        <li><b>90 €</b> repas cubain, 1 coupe de champagne + 1 verre de vin</li>
+        <li><b>Le Chaudron</b> 15 av. Roland Dorgelès, Mérignac</li>
+      </ul>
+      <div class="gift rv d3"><img src="img/lo-mejor-cadeau.jpg" alt="Carte cadeau Noël 2026 Lo Mejor de Mí" data-lb="img/lo-mejor-cadeau.jpg"><p><b>🎁 Idée cadeau de Noël</b>Offrez la soirée : carte cadeau à 90 € par personne, spectacle, repas cubain et soirée dansante inclus.</p></div>
+      <div class="actions rv d3"><a class="btn btn-primary" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/spectacle-musical-lo-mejor-de-mi-le-reveillon">Acheter mes places</a><button class="btn btn-ghost" data-lb="img/lo-mejor.jpg,img/lo-mejor-cadeau.jpg">Voir l'affiche</button></div>
+    </div>
+  </div>
+</section>
 
 <!-- INTRO -->
 <section>
@@ -543,44 +574,43 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
     <p class="lead rv d2">Soirées, stages, festivals et concerts : réservez directement en ligne sur HelloAsso.</p>
 
     <div class="events">
-      <article class="ev feat rv" data-end="2026-11-22T21:00">
-        <div class="poster" data-lb="img/domingo-blanco.jpg"><img src="img/domingo-blanco.jpg" alt="Affiche Fresto, El Sonero del Amor, Domingo de Blanco, dimanche 22 novembre 2026" loading="lazy" style="object-position:top"></div>
-        <div class="info">
-          <span class="date">◆ Dimanche 22 novembre 2026 · Première fois en France</span>
-          <h3>Fresto — <span class="grad-text">Domingo de Blanco</span></h3>
-          <p>El Sonero del Amor en concert à Bordeaux, précédé d'un cours de Lady Style son cubain avec Yané, puis fiesta avec DJ Chanchan. Dress code : tout en blanc !</p>
-          <ul class="ev-facts">
-            <li><b>14h</b> Lady Style son cubain avec Yané</li>
-            <li><b>15h</b> ouverture des portes + cocktail de bienvenue</li>
-            <li><b>16h</b> concert de Fresto</li>
-            <li><b>17h30 → 21h</b> fiesta avec DJ Chanchan</li>
-            <li><b>35 €</b> prévente · dress code blanc</li>
-            <li><b>Le Chaudron</b> 15 av. Roland Dorgelès, Mérignac</li>
-          </ul>
-          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-fresto-el-sonero-del-amor">Réserver ma place</a><button class="btn btn-ghost btn-sm" data-lb="img/domingo-blanco.jpg">Voir l'affiche</button></div>
-        </div>
-      </article>
-      <article class="ev wide rv" data-end="2026-11-27T02:00">
-        <div class="info">
-          <span class="date">◆ Jeudi 26 novembre 2026</span>
-          <h3>Fresto à Montpellier — <span class="grad-text">El sonero del amor</span></h3>
-          <p>Dernière date de la tournée française de Fresto, à Pérols (34).</p>
-          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/concert-de-fresto-a-montpellier-perols">Réserver</a></div>
-        </div>
-      </article>
       <article class="ev feat rv" data-end="2027-01-01T02:00">
-        <div class="poster" data-lb="img/reveillon.jpg"><img src="img/reveillon.jpg" alt="Affiche Lo Mejor de Mí, le musical, réveillon du 31 décembre 2026" loading="lazy" style="object-position:top"></div>
+        <div class="poster" data-lb="img/lo-mejor.jpg,img/lo-mejor-cadeau.jpg"><img src="img/lo-mejor.jpg" alt="Affiche Lo Mejor de Mí, le musical, réveillon du 31 décembre 2026" loading="lazy" style="object-position:top"></div>
         <div class="info">
-          <span class="date">◆ Réveillon · 31 décembre 2026</span>
+          <span class="date">◆ Réveillon · Jeudi 31 décembre 2026</span>
           <h3>Lo Mejor de Mí — <span class="grad-text">le Musical</span></h3>
-          <p>Un voyage à travers l'histoire de la musique cubaine, inspiré de l'album de Mixael Cabrera, avec le Son cubain en vedette : orchestre live, danseurs et théâtre. Puis cocktail dînatoire et fiesta à El Solar Habanero jusqu'à 1h pour fêter la nouvelle année aux rythmes de Cuba.</p>
+          <p>Le Son de Cuba sur scène avec musiciens en live, danseurs et théâtre, puis repas cubain et fiesta avec tous les artistes jusqu'à 2h du matin. Places et cartes cadeaux sur HelloAsso.</p>
+          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/spectacle-musical-lo-mejor-de-mi-le-reveillon">Acheter mes places</a><button class="btn btn-ghost btn-sm" data-lb="img/lo-mejor.jpg,img/lo-mejor-cadeau.jpg">Voir l'affiche</button></div>
+        </div>
+      </article>
+      <article class="ev feat rv" data-end="2027-02-08T02:00">
+        <div class="poster" data-lb="img/chemins-eau.jpg,img/chemins-eau-planning.jpg"><img src="img/chemins-eau-planning.jpg" alt="Planning des stages Les Chemins de l'eau à travers la danse" loading="lazy" style="object-position:top"></div>
+        <div class="info">
+          <span class="date">◆ Samedi 6 &amp; dimanche 7 février 2027</span>
+          <h3>Les Chemins de l'eau <span class="grad-text">à travers la danse</span></h3>
+          <p>Un week-end de stages tous niveaux accompagnés par des musiciens, au Château de Thouars (Talence) : clave afro-caribéenne avec Ceïba, Yoruba, Ochún et rumba yambú avec Yané, afro-brésilien (Yemanjá) et samba avec Lizandra Duarte, tangos flamenco avec Cécilia González, conférence dansée « Habiter la danse » avec Khady Sarr. Samedi soir : fiesta latina avec DJ El Plátano jusqu'à 2h.</p>
           <ul class="ev-facts">
-            <li><b>20h</b> ouverture des portes</li>
-            <li><b>21h</b> spectacle</li>
-            <li><b>90 €</b> cocktail dînatoire, 1 coupe de champagne + 1 verre de vin</li>
-            <li><b>Le Chaudron</b> 15 av. Roland Dorgelès, Mérignac</li>
+            <li><b>80 € / 90 €</b> full pass week-end (adhérent / non adhérent)</li>
+            <li><b>50 € / 55 €</b> full pass samedi · 40 € / 45 € dimanche</li>
+            <li><b>15 € / 17 €</b> stage à l'unité · soirée 6 € / 7 €</li>
+            <li><b>Château de Thouars</b> 27 allée des Petits Rois, Talence</li>
           </ul>
-          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano/evenements/spectacle-musical-lo-mejor-de-mi-le-reveillon">Réserver mon réveillon</a><button class="btn btn-ghost btn-sm" data-lb="img/reveillon.jpg">Voir l'affiche</button></div>
+          <div class="actions"><a class="btn btn-primary btn-sm" target="_blank" rel="noopener" href="https://www.helloasso.com/associations/suena-cubano">Réserver sur HelloAsso</a><button class="btn btn-ghost btn-sm" data-lb="img/chemins-eau.jpg,img/chemins-eau-planning.jpg">Artistes &amp; planning</button></div>
+        </div>
+      </article>
+      <article class="ev feat rv" data-end="2027-04-22T00:00">
+        <div class="poster" data-lb="img/voyage-cuba.jpg"><img src="img/voyage-cuba.jpg" alt="Affiche Voyage à Cuba du 9 au 21 avril 2027" loading="lazy" style="object-position:top"></div>
+        <div class="info">
+          <span class="date">◆ Du 9 au 21 avril 2027</span>
+          <h3>Voyage à <span class="grad-text">Cuba</span></h3>
+          <p>Une exploration inoubliable à travers les rues et les rythmes de Cuba avec Yané : La Havane, Villa Clara et Trinidad. Cours de danses, concerts et spectacles, randonnées, fiesta… et sorpresas !</p>
+          <ul class="ev-facts">
+            <li><b>13 jours</b> La Havane · Villa Clara · Trinidad</li>
+            <li><b>15 places</b> voyage limité à 15 personnes</li>
+            <li><b>Départ</b> de Madrid</li>
+            <li><b>Infos</b> auprès de Yané : 06 18 26 37 03</li>
+          </ul>
+          <div class="actions"><a class="btn btn-primary btn-sm" href="#contact">Je veux partir</a><button class="btn btn-ghost btn-sm" data-lb="img/voyage-cuba.jpg">Voir l'affiche</button></div>
         </div>
       </article>
     </div>
@@ -785,7 +815,7 @@ footer.site{border-top:1px solid var(--line);padding:50px 0 34px;background:var(
   }));
 
   // countdown
-  const target=new Date('2026-10-31T14:00:00+01:00').getTime();
+  const target=new Date('2026-12-31T20:00:00+01:00').getTime();
   const cd=document.getElementById('cd');
   const pad=n=>String(n).padStart(2,'0');
   const tick=()=>{let d=Math.max(0,target-Date.now())/1000;
